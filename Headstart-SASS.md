@@ -1,18 +1,18 @@
-# Moving from CSS to SASS
+# Headstart SASS Intro
 
 This page provides a very short introduction to SASS (mainly useful links) and the new stylesheet structure in Headstart.
 
-## What is SASS?
+### What is SASS?
 
 SASS is a CSS extension that basically makes writing and organizing CSS a lot easier. Only .scss files are written manually and SASS converts the authored `.scss` files to a single `.css` file.
 
-## Installing SASS
+### Installing SASS
 
 Very straighforward:
 
 [http://sass-lang.com/install](http://sass-lang.com/install) covers all Windows, Max & Linux.
 
-## Run SASS
+### Run SASS
 
 Once installed run
 
@@ -20,7 +20,7 @@ Once installed run
 
 and SASS will continue to watch all the files in the folder and recreate `main.css` as soon changes are detected.
 
-# Headstart Stylesheet Architecture
+## Headstart Stylesheet Architecture
 
 The current architecture was inspired by a few proposed project structures ([Source 1](https://www.sitepoint.com/architecture-sass-project/), [Source 2](http://thesassway.com/beginner/how-to-structure-a-sass-project)) and adapted to Headstart.
 
